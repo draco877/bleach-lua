@@ -3,7 +3,7 @@ Urban Reloaded
 
 ## Usage
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_USERNAME/bleach-lua/main/bleach.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/draco877/bleach-lua/main/bleach.lua"))()
 ```
 
 ## Features
